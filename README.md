@@ -1,6 +1,6 @@
 # 🎵 City Morgue — интерактивное демо
 
-![mode](https://img.shields.io/badge/mode-standalone-red) ![frontend](https://img.shields.io/badge/frontend-React-61DAFB) ![hosting](https://img.shields.io/badge/hosting-Vercel-black)
+ ![frontend](https://img.shields.io/badge/frontend-React-61DAFB) ![hosting](https://img.shields.io/badge/hosting-Vercel-black)
 
 Интерактивный веб-проект о City Morgue: история группы, музыка, концерты и демо-магазин мерча.
 
